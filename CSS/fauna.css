@@ -1,0 +1,46 @@
+/* Reset e aparência geral */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e9f7ee;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+/* Card principal */
+main .card {
+    background: #fff;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Imagens dos animais */
+.animal-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Tipografia e espaçamento */
+h2 { color: #2e7d32; border-left: 5px solid #4caf50; padding-left: 10px; }
+h3 { margin-top: 1rem; }
+
+/* Rodapé */
+footer { position: relative; }
+
+/* Ajustes responsivos */
+@media (max-width: 575.98px) {
+    .animal-img { width: 110px; height: 110px; }
+    header h1 { font-size: 1.4rem; }
+    main .card { padding: 1rem; }
+}

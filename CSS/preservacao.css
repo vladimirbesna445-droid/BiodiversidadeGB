@@ -1,0 +1,57 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: whitesmoke;
+  height: 100%;
+}
+  header{
+    text-align: center;
+    color: blue;
+
+  }
+  nav{
+    background-color: black;
+  text-align: center;
+  padding: 10px;
+  }
+  nav a{
+    color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  }
+  main{
+    text-align: center;
+    color: blue;
+    -webkit-text-stroke: 2px black;
+  }
+  .lot{
+    background-color: green;
+    color: white;
+    border-radius: 1.5px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: Bodoni MT;
+  }
+  .lot img{
+    width: 100%;
+    height: 100%;
+  }
+   p{
+    text-align: center;
+    color: white;
+    background: green;
+    font-family: Stencil;
+  }
+
+  .footer{
+    background-color: brown;
+    color: white;
+    font-family: ALGERIAN;
+    text-align: center;
+    padding: 10px;
+  }
+  ul{
+    
+  }

@@ -1,0 +1,109 @@
+/*configuração globais*/
+		*{
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			font-family: Arial, sans-serif;
+		}
+
+		body{
+			line-height: 1.6px;
+			background-color: #f0f7f4; /*verde claro*/
+			color: white;
+		}
+
+		/*cabeçalho de navegação*/
+		header{
+			background-color: #2e7d32;/*verde floresta*/
+			color: white;
+			padding: 2rem;
+			text-align: center;
+		}
+
+		nav{
+			background-color: #1b4332;
+			padding: 10px;
+			text-align: center;
+			position: sticky;
+			top: 0;
+		}
+
+
+		nav a{
+			color: white;
+			text-decoration: none;
+			margin: 0 15px;
+			font-weight: bold;
+			transition: 0.3s;
+		}
+
+
+		nav a:hover{
+			text-shadow: 0 0 10px rgba(255,255,255,0.5);
+			color: #fff;
+			/*cor ao passar o mause*/
+		}
+
+		main{
+			padding:20px;
+			max-width: 1000px;
+			margin: 20px auto;
+		}
+
+		 h2{
+			text-align: center;
+			color: black;
+			margin-bottom: 20px;
+			display: iline-block;
+		}
+
+		/*estilação da lista de biomas (sua div .cont)*/
+		.cont{
+			background-color: red;background: white;
+			padding: 20px;
+			border-radius: 12px;
+			box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+			margin-bottom:  30px;
+		}
+		.cont li {
+			background: #95d5b2;
+			padding: 10px;
+			border-radius: 50px;
+			padding: 10px 25px;
+			font-weight: bold;
+			color: #1b4332;
+			margin: 5px;
+		}
+
+		/*seção de des*/
+		.des{
+			background: blue;
+			padding: 25px;
+			border-left: 8px solid #40916c;
+			border-radius: 8px;
+			font-size: 1.1;
+		}
+
+		
+		.cont ul{
+			list-style-type: none; /*remove as bolinhas padrão*/
+			color:black;
+			padding: 0;
+			display: flex;
+			justify-content: space-around;
+			flex-wrap: wrap;
+		}
+
+		/*rodapé*/
+		footer{
+			text-align: center;
+			padding:20px ;
+			background: red;
+			color: #95d5b2;
+			margin-top: 10%;
+		}
+
+		.lote li{
+			text-align: center;
+			color: blue;
+		}

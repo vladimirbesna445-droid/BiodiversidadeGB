@@ -1,0 +1,67 @@
+ .pro{
+ 	font-family: Arial, sans-serif;
+ 	margin: 0;
+ 	padding: 0;
+ 	background: yellow;
+ 	height: auto;
+ 	background-image: url("../IMG/imagem.png");
+ 	width: auto;
+ }
+ .header{
+ 	transform: translateX(10px);
+ 	background-color: green;
+ 	color: white;
+ 	text-align: center;
+ 	padding: 20px;
+ 	border-radius: 10px;
+ 	border-color: yellow;
+ 	width: auto;
+ }
+ .nav{
+ 	background-color: brown;
+ 	text-align: center;
+ 	padding: 10px;
+ }
+ .nav a {
+ 	color: white;
+ 	text-decoration: none;
+ 	margin: 0 15px;
+ 	font-weight: bold;
+ }
+ .nav hover{
+ 	text-decoration: underline;
+ }
+ /*rodapé*/
+ .bottom-footer a{
+ background-color: purple;
+ color: white;
+ margin: 0px 22px;
+ border: 1px solid white;
+ padding: 10px 20px;
+ border-radius: 50px;
+ }
+ .bottom-footer span{
+ 	padding: 10px 15px;
+ 	color: white;
+ 	transform: translateX(10px);
+ }
+ .bottom-footer{	
+ 	text-align: center;
+ 	padding: 20px;
+ }
+
+ .princ{
+ 	color: white;
+ 	font-size:22px ;
+ 	padding: 20px;
+ 	height: 700px;
+
+ }
+ .princ h2{
+ 	color: white;
+ 	text-align: center;
+ 	background-color: blue;
+ 	font-family: wide latin ;
+ }
+
+	
